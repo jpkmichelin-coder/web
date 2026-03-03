@@ -1,0 +1,20 @@
+{
+  "name": "ido-codegen",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc && vite build",
+    "start": "vite"
+  },
+  "devDependencies": {
+    "@types/qrcode": "^1.5.5",
+    "typescript": "^5.2.2",
+    "vite": "^4.4.5",
+    "@types/dompurify": "^3.0.5"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.3",
+    "dompurify": "^3.0.9"
+  }
+}

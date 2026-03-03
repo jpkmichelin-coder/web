@@ -1,0 +1,44 @@
+<!doctype html>
+<html style="display: none">
+  <head>
+    <link rel="icon" type="image/svg+xml" href="/acme-icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ACME</title>
+
+    <script
+      src="https://platform-websdk.transmitsecurity.io/platform-websdk/1.12.x/ts-platform-websdk.js"
+      id="platform-sdk"
+      defer="true"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/gh/shuqikhor/Vanilla-OTP-Input@main/vanilla-otp.min.js"></script>
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <div class="page">
+      <header>
+        <div class="row">
+          <a href="/" class="logo"><img src="/acme-logo.svg" /></a>
+          <div id="journey-name" class="kvp-label">
+            <div class="key">Journey name:</div>
+            <div class="value">fcea481d-87f2-4f35-8b0e-f6fd8f6a3a2e</div>
+          </div>
+        </div>
+        <div class="row">
+          <div id="debug-pin" class="kvp-label"></div>
+          <button id="restart-button" class="tertiary"><img src="/restart.svg" />Restart</button>
+        </div>
+      </header>
+      <main>
+        <div id="app"></div>
+      </main>
+      <footer>
+        <img src="/mosaic-logo.svg" />
+      </footer>
+    </div>
+    <div id="overlays"></div>
+  </body>
+</html>
